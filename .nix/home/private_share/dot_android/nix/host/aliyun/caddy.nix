@@ -39,6 +39,24 @@
           }
         }
 
+        # Tianqin MCP routes: preserve full path, no browser forward_auth redirect.
+        handle /mcp/tianqin/ping {
+          reverse_proxy 127.0.0.1:18766 { flush_interval -1 }
+          header Cache-Control "no-store"
+        }
+        handle /mcp/tianqin {
+          reverse_proxy 127.0.0.1:18765 { flush_interval -1 }
+          header Cache-Control "no-store"
+        }
+        handle /.well-known/oauth-protected-resource/mcp/tianqin {
+          reverse_proxy 127.0.0.1:18765
+        }
+
+        handle /.well-known/oauth-authorization-server/auth {
+          rewrite * /auth/.well-known/openid-configuration
+          reverse_proxy 127.0.0.1:9091
+        }
+
         # Existing homepage and all other static pages remain public.
         handle {
           root * /var/www/dsoleaf

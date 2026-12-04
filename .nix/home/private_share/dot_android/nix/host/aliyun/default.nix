@@ -6,6 +6,8 @@
     ./hardware-configuration.nix
     ./image.nix
     ./caddy.nix
+    ./tianqin-mcp.nix
+    ./tianqin-oidc.nix
     ./authelia.nix
     ./wireguard.nix
   ];

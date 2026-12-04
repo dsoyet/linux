@@ -40,7 +40,26 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "tianqin-mcp-src": "tianqin-mcp-src"
+      }
+    },
+    "tianqin-mcp-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796351641,
+        "narHash": "sha256-+PnXgP130YOh1jKSIKA+yfOjzqjJtK1FQGxIXVB9tNk=",
+        "ref": "main",
+        "rev": "3af439d184362b556e0e7b201b6a4c5631dbc47f",
+        "revCount": 1,
+        "type": "git",
+        "url": "ssh://git@github-tianqin-mcp/dsoyet/tianqin-mcp.git"
+      },
+      "original": {
+        "ref": "main",
+        "rev": "3af439d184362b556e0e7b201b6a4c5631dbc47f",
+        "type": "git",
+        "url": "ssh://git@github-tianqin-mcp/dsoyet/tianqin-mcp.git"
       }
     }
   },

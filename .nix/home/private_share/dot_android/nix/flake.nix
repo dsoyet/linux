@@ -2,6 +2,10 @@
   description = "NixOS configuration";
 
   inputs = {
+    tianqin-mcp-src = {
+      url = "git+ssh://git@github-tianqin-mcp/dsoyet/tianqin-mcp.git?ref=main&rev=3af439d184362b556e0e7b201b6a4c5631dbc47f";
+      flake = false;
+    };
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
